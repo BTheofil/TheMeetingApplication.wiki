@@ -5,4 +5,4 @@
 
 # Do this when want to run docker image in server
 the magic command
-* docker run -d -p 127.0.0.1:8081:8081 btheofil/meeting-server:{version}
+* docker run -d --env-file /root/meeting.env -p 127.0.0.1:8081:8081 -v /root/meeting-db:/app/database {repo_name:version}
